@@ -221,7 +221,7 @@ function BalanceBody(): ReactElement {
     return (
       <div>
         <div style={{ fontSize: 12, color: COLOR.labelSecondary }}>
-          尚未设置 API Key。输入后 Key 会持久保存（并同步写入 D:\dsh\deepseek-harness\.env），
+          尚未设置 API Key。输入后 Key 会持久保存（并同步写入 .env 文件），
           以后每次启动自动加载，无需重复输入。
         </div>
         <KeyInput />

@@ -25,7 +25,7 @@ const HISTORY_FILE = join(process.env.DSH_HOME ?? process.cwd(), 'dsh-dsb-balanc
 const KEY_FILE = join(process.env.DSH_HOME ?? process.cwd(), 'dsh-dsb-balance-key.json')
 
 /** The .env file the API key is loaded from and written back to. */
-const ENV_FILE = 'D:\\dsh\\deepseek-harness\\.env'
+const ENV_FILE = join(process.env.DSH_HOME ?? process.cwd(), '.env')
 
 /** Variable name inside the .env file. */
 const ENV_VAR = 'DEEPSEEK_API_KEY'

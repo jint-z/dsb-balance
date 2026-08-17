@@ -34,7 +34,7 @@ DeepSeek API 实时余额显示插件（DeepSeek Harness 扩展包）：右下�
 
 | 字段 | 默认值 | 说明 |
 | --- | --- | --- |
-| `envFile` | `D:\dsh\deepseek-harness\.env`（代码内默认值，建议显式配置） | 写入/读取 `DEEPSEEK_API_KEY` 的 `.env` 文件路径 |
+| `envFile` | `$DSH_HOME/.env`（`DSH_HOME` 未设置时用进程工作目录） | 写入/读取 `DEEPSEEK_API_KEY` 的 `.env` 文件路径 |
 | `keyFile` | `$DSH_HOME/dsh-dsb-balance-key.json`（`DSH_HOME` 未设置时用进程工作目录） | API Key 的持久存储路径 |
 
 Key 优先级：`.env` 中的值优先；其次为持久化的 key 文件。UI 中保存或清除 Key 会同步更新两者。
